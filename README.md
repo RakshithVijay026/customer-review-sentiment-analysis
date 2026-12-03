@@ -117,3 +117,11 @@ The notebook includes cells that generate a Streamlit deployment package contain
 **Rakshith**  
 Data Science & Machine Learning  
 [GitHub](https://github.com/)
+
+## Application Preview
+
+### Sentiment Prediction
+![Sentiment Prediction](assets/sentiment_prediction.png)
+
+### Prediction Results
+![Prediction Results](assets/prediction_result.png)
